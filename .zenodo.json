@@ -1,0 +1,33 @@
+{
+  "upload_type": "dataset",
+  "title": "関東大震災復興小公園（東京市） / Small reconstruction parks after the 1923 Great Kanto Earthquake (Tokyo City)",
+  "description": "<p>関東大震災では、公園緑地や広場が焼け止まりとなったことが火災の鎮火要因の一つとされ、公園設置の重要性が高まりました。</p><p>東京市はこれを踏まえ、震災の焼失区域において、復興小学校に隣接させるなどして52か所の小公園を整備しました。</p><p>このデータは、東京都都市整備局のパンフレット「復興小公園の再生」（2023年8月）をもとに、52か所の小公園の位置と概要をポイントで示したものです。</p><p>Point locations and descriptions of the 52 small parks built by Tokyo City in the burned areas after the 1923 Great Kanto Earthquake, based on a 2023 pamphlet by the Tokyo Metropolitan Government.</p><h4>出典資料 / Sources</h4><ul><li>東京都都市整備局市街地整備部企画課「復興小公園の再生」（パンフレット）, 2023年8月発行, 登録番号(5)43（参照 2023-12-08）</li></ul>",
+  "creators": [
+    {
+      "name": "益邑, 明伸",
+      "affiliation": "東京都立大学"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "関東大震災",
+    "震災復興",
+    "復興小公園",
+    "公園",
+    "東京",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-smallpark/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

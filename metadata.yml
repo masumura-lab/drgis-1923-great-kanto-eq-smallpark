@@ -1,0 +1,87 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# 現行サイト（masumura.ues.tmu.ac.jp/dr_gis）のダウンロードページの記載をもとに作成。
+
+id: drgis-1923-great-kanto-eq-smallpark
+title:
+  ja: 関東大震災復興小公園（東京市）
+  en: Small reconstruction parks after the 1923 Great Kanto Earthquake (Tokyo City)
+description:
+  ja: |
+    関東大震災では、公園緑地や広場が焼け止まりとなったことが火災の鎮火要因の一つとされ、公園設置の重要性が高まりました。
+    東京市はこれを踏まえ、震災の焼失区域において、復興小学校に隣接させるなどして52か所の小公園を整備しました。
+    このデータは、東京都都市整備局のパンフレット「復興小公園の再生」（2023年8月）をもとに、52か所の小公園の位置と概要をポイントで示したものです。
+  en: |
+    Point locations and descriptions of the 52 small parks built by Tokyo City in the burned areas after the 1923 Great Kanto Earthquake, based on a 2023 pamphlet by the Tokyo Metropolitan Government.
+event: 1923-great-kanto-eq
+regions: [東京市]
+period: "1926-1931"
+version: 1.0.0
+release_date: "2026-12-10"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 東京都立大学
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興に関するGISデータアーカイブ」データ
+
+sources:
+  - text: 東京都都市整備局市街地整備部企画課「復興小公園の再生」（パンフレット）, 2023年8月発行, 登録番号(5)43（参照 2023-12-08）
+    url: https://www.toshiseibi.metro.tokyo.lg.jp/bosai/fukkou-kouen-saisei.html
+method: |
+  パンフレットに記載された各公園の所在地をもとにポイントを作成し、パンフレットの記載内容を属性として入力した（2023年12月、益邑明伸）。
+  2026年の移行時に、列名を英語にそろえ、GISソフトが付けた列（OBJECTID・WKT）と、ジオメトリと重複する緯度・経度の列を除いた。
+accuracy: |
+  ポイントは現在の公園の位置を示すもので、開設当時の区域や形状は表さない。
+crs: 6668                       # JGD2011（地理座標）
+
+files:
+  - id: tokyo
+    path: data/tokyo.geojson
+    title: 東京市
+    geometry_type: Point
+
+attributes:
+  - name: id
+    type: integer
+    description: 通し番号（1〜52）
+  - name: ward
+    type: string
+    description: 現在の区名（例："千代田区"）
+  - name: ward_no
+    type: integer
+    description: パンフレットに書かれている区ごとの番号
+  - name: name
+    type: string
+    description: 2023年現在の公園名
+  - name: former_name
+    type: string
+    description: 旧公園名（公園名が変更された場合のみ）
+  - name: description
+    type: string
+    description: パンフレットに書かれている公園の説明
+  - name: school_relation
+    type: string
+    description: 小学校との位置関係（パンフレットの4類型："校庭に隣接" / "校舎に隣接" / "道路が介在" / "その他"）
+  - name: area_m2
+    type: integer
+    description: 面積（平方メートル、パンフレットの記載）
+  - name: opened
+    type: integer
+    description: 開設年（西暦）
+  - name: closed
+    type: integer
+    description: 廃止年（西暦、廃止された場合のみ）
+  - name: address
+    type: string
+    description: 現住所（区名以下）
+
+extra_assets: []
+related_maps:
+  - title: 地図と振り返る関東大震災100年
+    url: https://experience.arcgis.com/experience/b200443172c240b1b14bac79fb8e386b
+related_publications: []
+keywords: [関東大震災, 震災復興, 復興小公園, 公園, 東京, GIS]
