@@ -26,6 +26,7 @@
 | 版 | 1.0.0 |
 | 作成者 | 益邑明伸（東京都立大学） |
 | ライセンス | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) |
+| DOI | [10.5281/zenodo.25132383](https://doi.org/10.5281/zenodo.25132383) |
 
 ### ファイル
 
